@@ -1,8 +1,8 @@
 import math
-def rectangulo(base, altura):
+def rectangulo(base,altura):
         area = base * altura
         perimetro = 2 * (base + altura)
-        return area, perimetro
+        return f'El area es {area} \nEl perimetro es {perimetro}'
 
 def triangulo(base,altura):
         area=(base*altura)/2
@@ -10,7 +10,7 @@ def triangulo(base,altura):
         perimetro= base+altura+hipotenusa
         return f'El area es {area} \nEl perimetro es {perimetro}'
 
-def circulo (radio,nulo)
+def circulo (radio,nulo):
         area=math.pi*(radio**2)
         perimetro=math.pi*(2*radio)
         return f'El area es {area} \nEl perimetro es {perimetro}'

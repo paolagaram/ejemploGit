@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 from figuras import rectangulo
@@ -10,7 +9,7 @@ print ("El archivo ha sido leido")
 
 for index, row in df.iterrows():
         if row ['FIGURA']=='r':
-                 print(f"Fila {index}: FIGURA={row['FIGURA']},Radio={row['MEDIDA1']}")
+                 print (f"Fila {index}: FIGURA={row['FIGURA']}, Base={row['MEDIDA1']}, Altura={row['MEDIDA2']}")
                  base=row['MEDIDA1']
                  altura=row['MEDIDA2']
                  print(rectangulo(base,altura))
@@ -20,7 +19,8 @@ for index, row in df.iterrows():
                  nulo=row['MEDIDA2']
                  print(circulo(radio,nulo))
         elif row['FIGURA']=='t':
-                 print(f"FIla {index}: FIGURA={row['FIGURA']}, Base={row['MEDIDA1']}, Altura={row['MEDIDA2']}")
+                 print(f"Fila {index}: FIGURA={row['FIGURA']}, Base={row['MEDIDA1']}, Altura={row['MEDIDA2']}")
                  base=row['MEDIDA1']
                  altura=row['MEDIDA2']
                  print(triangulo(base,altura))
+
